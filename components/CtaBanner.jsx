@@ -1,0 +1,2 @@
+import {phone,phoneLink} from "../data/site";
+export default function CtaBanner(){return <section className="cta"><div className="wrap cta-inner"><div className="cta-copy"><span className="blueprint">⌂</span><div><h2>अपने सपनों के घर की योजना आज ही बनवाएँ</h2><p>Let&apos;s Build Your Dream Project Today!</p></div></div><a className="cta-call" href={phoneLink}><b>☎ {phone}</b><span>हमसे अभी संपर्क करें <i>|</i> Call Us Now</span></a></div></section>}
