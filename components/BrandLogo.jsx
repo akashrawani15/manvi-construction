@@ -6,6 +6,11 @@ export default function BrandLogo({ dark = false }) {
         src={dark ? "/logo/manvi-full-dark.png" : "/logo/manvi-full.png"}
         alt="Manvi Construction — Map, Interior, Exterior"
       />
+      <span>
+        <strong>MANVI</strong>
+        <b>CONSTRUCTION</b>
+        <small>MAP • INTERIOR • EXTERIOR</small>
+      </span>
     </a>
   );
 }
