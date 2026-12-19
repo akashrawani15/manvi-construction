@@ -6,19 +6,19 @@ export default function JharkhandStrip() {
       <div className="jharkhand-motif" aria-hidden="true" />
       <div className="wrap">
         <h2 className="center-title">
-          हम गर्व से झारखंड की धरती पर निर्माण कर रहे हैं
-          <span>Proudly Building on the Land of Jharkhand</span>
+          Proudly Building on the Land of Jharkhand
+          <span>हम गर्व से झारखंड की धरती पर निर्माण कर रहे हैं</span>
         </h2>
         <p className="places-subtag">
-          ✦ अपना झारखंड, अपना घर, अपना विश्वास • जय जोहार ✦
+          ✦ Apna Jharkhand, Apna Ghar, Apna Vishwas • जय जोहार ✦
         </p>
         <div className="places-grid">
           {places.map(([hi, en, img]) => (
             <article className="place" key={en}>
               <img src={img} alt={en} loading="lazy" />
               <p>
-                {hi}
-                <small>{en}</small>
+                {en}
+                <small>{hi}</small>
               </p>
             </article>
           ))}

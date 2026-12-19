@@ -21,18 +21,21 @@ export default function ServicesIndexPage() {
           <div className="hero-shade" />
           <div className="wrap service-hero-content">
             <p className="service-breadcrumb">
-              <Link href="/">होम / Home</Link> <span>/</span> हमारी सेवाएं / Our Services
+              <Link href="/">Home / होम</Link> <span>/</span> Our Services / हमारी सेवाएं
             </p>
             <h1>
-              हमारी संपूर्ण निर्माण सेवाएं
-              <span>Complete Construction &amp; Design Services</span>
+              Complete Construction &amp; Design Services
+              <span>हमारी संपूर्ण निर्माण सेवाएं</span>
             </h1>
             <p className="service-hero-lead">
-              झारखंड में घर, शोरूम, इंडस्ट्रियल शेड, इंटीरियर और रिनोवेशन के लिए एक भरोसेमंद समाधान।
+              Trusted end-to-end solutions in Jharkhand for residential, commercial, industrial, interior, exterior &amp; renovation projects.
+            </p>
+            <p className="service-hero-lead en">
+              झारखंड में घर, शोरूम, इंडस्ट्रियल शेड, इंटीरियर, एक्सटीरियर और रिनोवेशन के लिए एक भरोसेमंद समाधान।
             </p>
             <div className="hero-actions">
               <a className="button gold-button" href={phoneLink}>
-                मुफ़्त सलाह लें<small>Book Free Consultation</small>
+                Book Free Consultation<small>मुफ़्त सलाह लें</small>
               </a>
             </div>
           </div>
@@ -41,8 +44,8 @@ export default function ServicesIndexPage() {
         <section className="section-pad services-overview">
           <div className="wrap">
             <h2 className="center-title">
-              अपनी आवश्यकता के अनुसार सेवा चुनें
-              <span>Select a Service to Explore Details &amp; Sample Gallery</span>
+              Select a Service to Explore Details &amp; Sample Gallery
+              <span>अपनी आवश्यकता के अनुसार सेवा चुनें</span>
             </h2>
             <div className="service-index-grid">
               {serviceDetails.map((s) => (
@@ -53,13 +56,13 @@ export default function ServicesIndexPage() {
                   </Link>
                   <div className="service-index-body">
                     <h3>
-                      {s.hi}
-                      <small>{s.en}</small>
+                      {s.en}
+                      <small>{s.hi}</small>
                     </h3>
-                    <p>{s.summaryHi}</p>
-                    <p className="service-en-copy">{s.summaryEn}</p>
+                    <p>{s.summaryEn}</p>
+                    <p className="service-en-copy">{s.summaryHi}</p>
                     <Link href={`/services/${s.slug}`} className="button gold-button service-read-btn">
-                      विस्तार से देखें<small>Explore Service →</small>
+                      Explore Service →<small>विस्तार से देखें</small>
                     </Link>
                   </div>
                 </article>

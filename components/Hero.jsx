@@ -40,37 +40,37 @@ export default function Hero() {
       </div>
       <div className="hero-shade" />
       <div className="wrap hero-content">
-        <p className="eyebrow">झारखंड में आपका भरोसेमंद निर्माण साथी • अपना झारखंड, अपना विश्वास</p>
+        <p className="eyebrow">Your Trusted Construction Partner in Jharkhand • अपना झारखंड, अपना विश्वास</p>
         <h1>
-          हम बनाते हैं,
+          We Build
           <br />
-          <em>आपके सपनों का घर</em>
+          <em>Your Dreams</em>
         </h1>
-        <h2>We Build Your Dreams</h2>
+        <h2>हम बनाते हैं, आपके सपनों का घर</h2>
         <p className="hero-copy">
-          गुणवत्ता, विश्वास और समय पर पूर्णता के साथ
-          <br />
-          झारखंड में निर्माण का एक नया मानक।
-        </p>
-        <p className="hero-copy english">
           Quality, Trust &amp; Timely Delivery –
           <br />
           Setting New Standards in Jharkhand.
         </p>
+        <p className="hero-copy english">
+          गुणवत्ता, विश्वास और समय पर पूर्णता के साथ
+          <br />
+          झारखंड में निर्माण का एक नया मानक।
+        </p>
         <div className="hero-actions">
           <a className="button gold-button" href="#services">
-            हमारी सेवाएं देखें<small>Explore Services</small>
+            Explore Services<small>हमारी सेवाएं देखें</small>
           </a>
           <a className="button outline-button" href="#projects">
-            हमारे प्रोजेक्ट्स देखें<small>View Projects</small>
+            View Projects<small>हमारे प्रोजेक्ट्स देखें</small>
           </a>
         </div>
       </div>
 
       <div className="wrap hero-carousel-controls">
         <div className="hero-tag">
-          <span>{heroSlides[active].tagHi}</span>
-          <small>{heroSlides[active].tagEn}</small>
+          <span>{heroSlides[active].tagEn}</span>
+          <small>{heroSlides[active].tagHi}</small>
         </div>
         <div className="hero-nav-group">
           <button

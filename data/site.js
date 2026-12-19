@@ -1,6 +1,7 @@
-export const phone = "+91 95468 79098";
+export const phone = "095468 79098";
 export const phoneLink = "tel:+919546879098";
 export const email = "info@manviconstruction.com";
+export const address = "Old Area Office Barora, Dhanbad, Jharkhand (India) - 828306";
 export const menu = [
   ["होम", "Home", "home"], ["हमारे बारे में", "About Us", "about"],
   ["हमारी सेवाएं", "Our Services", "services"], ["हमारे प्रोजेक्ट्स", "Our Projects", "projects"],
@@ -45,6 +46,7 @@ export const serviceDetails = [
     hi: "घर निर्माण",
     en: "Residential Construction",
     img: "/images/services/residential.jpg",
+    heroImg: "/images/services/residential.jpg",
     taglineHi: "मजबूत नींव से सपनों के घर तक — वास्तु और आधुनिक डिज़ाइन के साथ",
     taglineEn: "From strong foundations to dream homes — crafted with Vastu & modern design",
     summaryHi: "Manvi Construction झारखंड में स्वतंत्र मकान, डुप्लेक्स, बंगला और अपार्टमेंट का संपूर्ण निर्माण करता है। हम 2D/3D नक्शा, नगर निगम/पंचायत प्लान अप्रूवल से लेकर चाबी सौंपने (Turnkey) तक पूरी गुणवत्ता सुनिश्चित करते हैं।",
@@ -67,6 +69,7 @@ export const serviceDetails = [
     hi: "वाणिज्यिक निर्माण",
     en: "Commercial Construction",
     img: "/images/services/commercial.jpg",
+    heroImg: "/images/services/commercial.jpg",
     taglineHi: "शोरूम, ऑफिस कॉम्प्लेक्स, होटल और व्यावसायिक इमारतों का भरोसेमंद निर्माण",
     taglineEn: "Reliable construction for showrooms, office complexes, retail plazas & commercial hubs",
     summaryHi: "हम व्यापारिक ज़रूरतों के अनुसार आकर्षक फ्रंट एलिवेशन, पर्याप्त पार्किंग, सुरक्षित इलेक्ट्रिकल/फायर लेआउट और तेज़ डिलीवरी के साथ वाणिज्यिक भवन बनाते हैं।",
@@ -89,6 +92,7 @@ export const serviceDetails = [
     hi: "औद्योगिक निर्माण",
     en: "Industrial Construction",
     img: "/images/services/industrial.jpg",
+    heroImg: "/images/services/industrial.jpg",
     taglineHi: "झारखंड के औद्योगिक व कोयलांचल क्षेत्र के लिए हेवी-ड्यूटी निर्माण समाधान",
     taglineEn: "Heavy-duty warehouses, factory sheds & industrial civil works across Jharkhand",
     summaryHi: "धनबाद, बोकारो और जमशेदपुर जैसे औद्योगिक क्षेत्रों के लिए हम पीईबी (PEB) वेयरहाउस, फैक्ट्री शेड, हेवी मशीनरी फाउंडेशन और इंडस्ट्रियल फ्लोरिंग का सुरक्षित निर्माण करते हैं।",
@@ -111,6 +115,7 @@ export const serviceDetails = [
     hi: "इंटीरियर डिज़ाइन",
     en: "Interior Design",
     img: "/images/services/interior-design-pic/interior4.jpg",
+    heroImg: "/images/services/interior.jpg",
     taglineHi: "आपके घर और ऑफिस को सुंदर, आरामदायक और प्रीमियम रूप देने की कला",
     taglineEn: "Bespoke interiors combining elegance, space optimization & warm craftsmanship",
     summaryHi: "मॉड्यूलर किचन, फॉल्स सीलिंग, कस्टम वॉर्डरोब, लिविंग रूम वुडवर्क और 3D विज़ुअलाइज़ेशन के साथ हम हर कमरे को आपकी पसंद के अनुसार सजाते हैं।",
@@ -138,6 +143,7 @@ export const serviceDetails = [
     hi: "एक्सटीरियर डिज़ाइन",
     en: "Exterior Design",
     img: "/images/services/exterior-design-pic/exterior-pic4.jpg",
+    heroImg: "/images/services/sample-elevation.jpg",
     taglineHi: "आकर्षक फ्रंट एलिवेशन, बाहरी फ़िनिशिंग और मज़बूत निर्माण की वास्तविक झलक",
     taglineEn: "Modern front elevations, exterior cladding, gates & ongoing site craftsmanship",
     summaryHi: "हम आधुनिक 2D/3D फ्रंट एलिवेशन, टेक्सचर पेंट, वुडन व स्टोन क्लैडिंग, बालकनी रेलिंग और आकर्षक मेन गेट डिज़ाइन के साथ मकान के बाहरी हिस्से को प्रीमियम पहचान देते हैं।",
@@ -149,6 +155,41 @@ export const serviceDetails = [
       ["मज़बूत प्लास्टर, वॉटरप्रूफिंग व बाहरी पेंट", "Weatherproof Plaster, Priming & Exterior Paint"],
     ],
     gallerySubEn: "Completed Exterior Designs — Manvi Construction",
+    designToWork: {
+      titleEn: "From 3D Design to Real Construction",
+      titleHi: "3D डिज़ाइन से वास्तविक निर्माण तक",
+      subtitleEn: "Exact on-site execution matching our 3D architectural elevation",
+      pairs: [
+        {
+          design: {
+            img: "/images/services/exterior-design-pic/design-thenwork/Exteriordesign1.jpg",
+            badge: "3D DESIGN • PROJECT 1",
+            titleEn: "3D Exterior Elevation Design",
+            titleHi: "3D एक्सटीरियर एलिवेशन डिज़ाइन",
+          },
+          work: {
+            img: "/images/services/exterior-design-pic/design-thenwork/work-exteriordesign1.jpg",
+            badge: "WORK IN PROGRESS",
+            titleEn: "Actual On-Site Construction",
+            titleHi: "साइट पर चल रहा वास्तविक निर्माण",
+          },
+        },
+        {
+          design: {
+            img: "/images/services/exterior-design-pic/design-thenwork/exterior-design2.jpg",
+            badge: "3D DESIGN • PROJECT 2",
+            titleEn: "3D Modern Duplex Concept",
+            titleHi: "3D मॉडर्न डुप्लेक्स डिज़ाइन",
+          },
+          work: {
+            img: "/images/services/exterior-design-pic/design-thenwork/exterior-design2-works.jpg",
+            badge: "WORK IN PROGRESS",
+            titleEn: "On-Site Structure & Plaster Work",
+            titleHi: "साइट पर स्ट्रक्चर व प्लास्टर कार्य",
+          },
+        },
+      ],
+    },
     gallery: [
       { img: "/images/services/exterior-design-pic/exterior-pic4.jpg", captionHi: "मॉडर्न डुप्लेक्स फ्रंट एलिवेशन", captionEn: "Modern Duplex Elevation & CNC Gate" },
       { img: "/images/services/exterior-design-pic/exterior-pic1.jpg", captionHi: "सिंगल-स्टोरी एक्सटीरियर व गेट डिज़ाइन", captionEn: "Single-Story Facade & Front Gate" },
@@ -165,11 +206,41 @@ export const serviceDetails = [
     },
   },
   {
+    slug: "floor-design",
+    icon: "⊞",
+    hi: "फ़्लोर डिज़ाइन एवं नक्शा",
+    en: "Floor Design",
+    img: "/images/services/floor-design-pic/floor-design5.jpg",
+    heroImg: "/images/banners/floor-design-banner.jpg",
+    containVisual: true,
+    taglineHi: "वास्तु, कॉलम लेआउट और सटीक नाप के साथ 2D आर्किटेक्चरल फ़्लोर प्लान",
+    taglineEn: "Vastu-compliant 2D floor plans, measured room layouts & structural column drawings",
+    summaryEn: "Manvi Construction creates accurate 2D architectural floor plans, column & centerline layouts, parking-integrated ground plans, and municipal approval drawings tailored to your exact plot dimensions.",
+    summaryHi: "Manvi Construction आपके प्लॉट के सटीक नाप और वास्तु के अनुसार 2D फ़्लोर प्लान, कॉलम लेआउट, पार्किंग डिज़ाइन और नगर निगम पास कराने योग्य नक्शे तैयार करता है।",
+    highlights: [
+      ["2D मेज़र्ड फ़्लोर प्लान व कमरों की सेटिंग", "2D Measured Floor Plans & Space Planning"],
+      ["कॉलम लेआउट व स्ट्रक्चरल ग्रिड ड्रॉइंग", "Structural Column & Centerline Grid Layouts"],
+      ["वास्तु के अनुसार किचन, पूजा व बेडरूम प्लान", "Vastu-Aligned Room, Kitchen & Puja Layouts"],
+      ["नगर निगम व पंचायत नक्शा अप्रूवल ड्रॉइंग", "Submission Drawings for Plan Approval"],
+    ],
+    gallerySubEn: "Architectural Floor Plans & Column Layouts — Manvi Construction",
+    gallery: [
+      { img: "/images/services/floor-design-pic/floor-design1.jpg", captionEn: "Ground Floor with Column Layout (33' × 56')", captionHi: "ग्राउंड फ़्लोर व कॉलम लेआउट", contain: true },
+      { img: "/images/services/floor-design-pic/floor-design2.jpg", captionEn: "First Floor with Column Layout (33' × 52'-9\")", captionHi: "फ़र्स्ट फ़्लोर व कॉलम लेआउट", contain: true },
+      { img: "/images/services/floor-design-pic/floor-design3.jpg", captionEn: "Ground Floor Measured Layout (33' × 56')", captionHi: "ग्राउंड फ़्लोर मेज़र्ड नक्शा", contain: true },
+      { img: "/images/services/floor-design-pic/floor-design4.jpg", captionEn: "First Floor Measured Layout (33' × 40'-11\")", captionHi: "फ़र्स्ट फ़्लोर मेज़र्ड नक्शा", contain: true },
+      { img: "/images/services/floor-design-pic/floor-design5.jpg", captionEn: "3BHK Ground Floor & Column Grid (29' × 48')", captionHi: "3BHK ग्राउंड फ़्लोर व कॉलम ग्रिड", contain: true },
+      { img: "/images/services/floor-design-pic/floor-design7.jpg", captionEn: "First Floor Plan with Balconies (28'-9\" × 46')", captionHi: "कवर्ड बालकनी सहित फ़र्स्ट फ़्लोर प्लान", contain: true },
+      { img: "/images/services/floor-design-pic/floor-design8.jpg", captionEn: "Ground Floor 3BHK + Open Kitchen (28'-9\" × 46')", captionHi: "ओपन किचन व पूजा कक्ष सहित 3BHK प्लान", contain: true },
+    ],
+  },
+  {
     slug: "renovation-remodeling",
     icon: "⚒",
     hi: "नवीनीकरण एवं मरम्मत",
     en: "Renovation & Remodeling",
     img: "/images/services/renovation.jpg",
+    heroImg: "/images/services/renovation.jpg",
     taglineHi: "पुराने मकान और ऑफिस को नया आधुनिक स्वरूप, मजबूती और बेहतर स्पेस दें",
     taglineEn: "Upgrade existing homes & offices with modern layouts, waterproofing & fresh finishes",
     summaryHi: "मकान में अतिरिक्त फ्लोर जोड़ना, फ्रंट एलिवेशन बदलना, वॉटरप्रूफिंग, टाइल्स/मार्बल रिप्लेसमेंट और किचन-बाथरूम रीमॉडलिंग का पूरा समाधान।",

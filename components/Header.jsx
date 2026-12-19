@@ -4,6 +4,12 @@ import Link from "next/link";
 import { menu, phoneLink, serviceDetails } from "../data/site";
 import BrandLogo from "./BrandLogo";
 
+const topSlugs = ["interior-design", "exterior-design", "floor-design"];
+const dropdownServices = [
+  ...topSlugs.map((slug) => serviceDetails.find((s) => s.slug === slug)).filter(Boolean),
+  ...serviceDetails.filter((s) => !topSlugs.includes(s.slug)),
+];
+
 export default function Header() {
   const [open, setOpen] = useState(false);
   const [servicesOpen, setServicesOpen] = useState(false);
@@ -65,12 +71,12 @@ export default function Header() {
                   onClick={() => setServicesOpen((prev) => !prev)}
                 >
                   <span>
-                    {hi} <em className="nav-caret">▾</em>
+                    {en} <em className="nav-caret">▾</em>
                   </span>
-                  <small>{en}</small>
+                  <small>{hi}</small>
                 </button>
                 <div className="nav-dropdown-menu" role="menu">
-                  {serviceDetails.map((s) => (
+                  {dropdownServices.map((s) => (
                     <Link
                       key={s.slug}
                       href={`/services/${s.slug}`}
@@ -80,8 +86,8 @@ export default function Header() {
                     >
                       <span className="nav-dropdown-icon">{s.icon}</span>
                       <span>
-                        <b>{s.hi}</b>
-                        <small>{s.en}</small>
+                        <b>{s.en}</b>
+                        <small>{s.hi}</small>
                       </span>
                     </Link>
                   ))}
@@ -91,23 +97,21 @@ export default function Header() {
                     role="menuitem"
                     onClick={closeAll}
                   >
-                    सभी सेवाएं देखें • View All Services →
+                    View All Services • सभी सेवाएं देखें →
                   </Link>
                 </div>
               </div>
             ) : (
-              <Link key={id} href={`/#${id}`} onClick={closeAll}>
-                <span>{hi}</span>
-                <small>{en}</small>
+              <Link key={id} href={id === "contact" ? "/contact" : `/#${id}`} onClick={closeAll}>
+                <span>{en}</span>
+                <small>{hi}</small>
               </Link>
             )
           )}
         </nav>
         <a className="talk-button" href={phoneLink}>
           <span>☎</span>
-          <span>
-            हमसे बात करें<small>Talk To Us</small>
-          </span>
+          <span>Talk To Us</span>
         </a>
       </div>
     </header>

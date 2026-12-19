@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { menu, serviceDetails, phone, phoneLink, email } from "../data/site";
+import { address, menu, serviceDetails, phone, phoneLink, email } from "../data/site";
 import BrandLogo from "./BrandLogo";
 
 export default function Footer() {
@@ -8,43 +8,31 @@ export default function Footer() {
       <div className="wrap footer-grid">
         <div className="footer-brand">
           <BrandLogo dark />
-          <p>
-            गुणवत्ता के साथ निर्माण,
-            <br />
-            विश्वास के साथ संबंध।
-            <small>Building Quality, Building Trust.</small>
-          </p>
+          <p>Building Quality, Building Trust.</p>
         </div>
         <div>
-          <h3>
-            त्वरित लिंक <span>| Quick Links</span>
-          </h3>
-          {menu.map(([hi, en, id]) => (
-            <Link className="footer-link" href={id === "services" ? "/services" : `/#${id}`} key={id}>
-              {hi}
-              <small>{en}</small>
+          <h3>Quick Links</h3>
+          {menu.map(([, en, id]) => (
+            <Link
+              className="footer-link"
+              href={id === "services" ? "/services" : id === "contact" ? "/contact" : `/#${id}`}
+              key={id}
+            >
+              {en}
             </Link>
           ))}
         </div>
         <div>
-          <h3>
-            हमारी सेवाएं <span>| Our Services</span>
-          </h3>
+          <h3>Our Services</h3>
           {serviceDetails.map((s) => (
             <Link className="footer-link" href={`/services/${s.slug}`} key={s.slug}>
-              {s.hi}
-              <small>{s.en}</small>
+              {s.en}
             </Link>
           ))}
         </div>
         <div>
-          <h3>
-            संपर्क जानकारी <span>| Contact Info</span>
-          </h3>
-          <p className="contact-line">
-            ⌖ धनबाद, झारखंड, भारत
-            <small>Dhanbad, Jharkhand, India</small>
-          </p>
+          <h3>Contact Info</h3>
+          <p className="contact-line">⌖ {address}</p>
           <a className="contact-line" href={phoneLink}>
             ☎ {phone}
           </a>

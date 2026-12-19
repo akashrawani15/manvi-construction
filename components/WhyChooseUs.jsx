@@ -12,16 +12,16 @@ export default function WhyChooseUs() {
       <div className="wrap why-layout">
         <div className="why-copy">
           <h2>
-            क्यों चुनें मनवी कंस्ट्रक्शन?
-            <span>Why Choose Manvi Construction?</span>
+            Why Choose Manvi Construction?
+            <span>क्यों चुनें मनवी कंस्ट्रक्शन?</span>
           </h2>
           <ul>
             {reasons.map((r) => (
               <li key={r}>
                 <i>✓</i>
                 <span>
-                  {r.split("|")[0]}
-                  <small>{r.split("|")[1]}</small>
+                  {r.split("|")[1]}
+                  <small>{r.split("|")[0]}</small>
                 </span>
               </li>
             ))}
@@ -33,9 +33,9 @@ export default function WhyChooseUs() {
           <img src={shots[2][0]} alt={shots[2][1]} loading="lazy" />
           <div className="stats">
             {[
-              ["8+", "वर्ष का अनुभव", "Years of Experience"],
-              ["250+", "पूर्ण प्रोजेक्ट्स", "Completed Projects"],
-              ["150+", "खुश ग्राहक", "Happy Clients"],
+              ["8+", "Years of Experience", "वर्ष का अनुभव"],
+              ["250+", "Completed Projects", "पूर्ण प्रोजेक्ट्स"],
+              ["150+", "Happy Clients", "खुश ग्राहक"],
             ].map((s) => (
               <div key={s[0]}>
                 <b>{s[0]}</b>
