@@ -1,6 +1,8 @@
+import Link from "next/link";
+
 export default function BrandLogo({ dark = false }) {
   return (
-    <a className={dark ? "brand footer-logo" : "brand"} href="#home">
+    <Link className={dark ? "brand footer-logo" : "brand"} href="/#home">
       <img
         className="brand-logo-full"
         src={dark ? "/logo/manvi-full-dark.png" : "/logo/manvi-full.png"}
@@ -11,6 +13,6 @@ export default function BrandLogo({ dark = false }) {
         <b>CONSTRUCTION</b>
         <small>MAP • INTERIOR • EXTERIOR</small>
       </span>
-    </a>
+    </Link>
   );
 }
