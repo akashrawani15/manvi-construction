@@ -42,11 +42,11 @@ export default function Hero() {
       <div className="wrap hero-content">
         <p className="eyebrow">Your Trusted Construction Partner in Jharkhand • अपना झारखंड, अपना विश्वास</p>
         <h1>
-          We Build
+          हम बनाते हैं,
           <br />
-          <em>Your Dreams</em>
+          <em>आपके सपनों का घर</em>
         </h1>
-        <h2>हम बनाते हैं, आपके सपनों का घर</h2>
+        <h2>We Build Your Dreams</h2>
         <p className="hero-copy">
           Quality, Trust &amp; Timely Delivery –
           <br />

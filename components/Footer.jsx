@@ -47,7 +47,8 @@ export default function Footer() {
       <div className="wrap footer-bottom">
         <span>© 2026 Manvi Construction. All Rights Reserved.</span>
         <span>
-          Designed with <b>♥</b> in Jharkhand
+          Designed with <b>♥</b> in Jharkhand • Developed by Akash Rawani (
+          <a href="tel:+917782095963">☎ 7782095963</a>)
         </span>
       </div>
     </footer>
